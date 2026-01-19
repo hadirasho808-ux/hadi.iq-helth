@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق حجز المواعيد الطبية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>جمهورية العراق - Republic of Iraq</h1>
+        <h2>وزارة الصحة - Ministry of Health</h2>
+    </header>
+
+    <main>
+        <section class="add-appointment">
+            <h3>إضافة موعد جديد</h3>
+            <input type="text" id="patientName" placeholder="اسم المريض">
+            <select id="doctorSelect">
+                <option value="">اختر الطبيب</option>
+                <option value="د. أحمد - عيادة الأسنان" data-clinic="عيادة الأسنان" data-color="#FFB6C1">د. أحمد</option>
+                <option value="د. ليلى - عيادة العيون" data-clinic="عيادة العيون" data-color="#ADD8E6">د. ليلى</option>
+                <option value="د. علي - عيادة الجلدية" data-clinic="عيادة الجلدية" data-color="#90EE90">د. علي</option>
+            </select>
+            <input type="date" id="appointmentDate">
+            <input type="time" id="appointmentTime">
+            <button id="addBtn">إضافة الموعد</button>
+        </section>
+
+        <section class="search-section">
+            <input type="text" id="searchInput" placeholder="ابحث عن موعد">
+        </section>
+
+        <section class="appointments-list">
+            <h3>قائمة المواعيد</h3>
+            <ul id="appointments"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
